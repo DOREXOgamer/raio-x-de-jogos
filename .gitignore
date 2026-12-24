@@ -1,0 +1,10 @@
+# Arquivos extraídos dos jogos, chaves e caminhos do PC: nunca publicar
+dados/
+recursos/
+# Programas de terceiros (ver README)
+ferramentas/cue4parse/
+ferramentas/gdre/
+__pycache__/
+*.pyc
+*.novo
+*.link
